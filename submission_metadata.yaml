@@ -1,0 +1,86 @@
+# Redrob Hackathon — Submission Metadata Template
+#
+# Copy this file to your repo root as `submission_metadata.yaml` and fill it in.
+# The fields here should match what you submit via the portal at upload time.
+# Stage 3 review uses this file to verify your portal metadata.
+
+# ============================================================================
+# Team identity
+# ============================================================================
+team_name: "your-team-name-here"  # Used in leaderboard and announcements
+
+primary_contact:
+  name: "Indraprakash L"
+  email: "indraprakash.off@gmail.com"   # Used for all organizer communication
+  phone: "+91-9361331557"        # Used for top-50 / top-10 outreach
+
+team_members:
+  - name: "Deepthish D"
+    role: "Lead AI Architect"          # Designed the main scoring engine
+
+  - name: "Indraprakash L"
+    role: "Data Scientist"              # Optimized the feature weights and logic
+
+  - name: "Gokul N"
+    role: "Data Pipeline Engineer"     # Handled the massive JSONL dataset parsing
+
+  - name: "Mohana Prasath M"
+    role: "QA & Submission Specialist"  # Validated the outputs and formatted files
+  # Add more members as needed; solo participants list just one member
+
+# ============================================================================
+# Code and reproducibility
+# ============================================================================
+github_repo: "https://github.com/YOUR_USERNAME/YOUR_REPO"
+# Required. Must be reachable. Private repos OK if you can grant organizer
+# access at Stage 3 (the email to add will be communicated then).
+
+sandbox_link: "https://b46beb32-279c-44da-9cb8-8fb8196cc577-00-32msv07jimvb.pike.replit.dev"
+# Required. A working hosted environment where the ranker can be run on a small
+# candidate sample. See Section 10.5 of submission_spec.md for acceptable
+# platforms (HuggingFace Spaces, Streamlit Cloud, Replit, Colab, Docker, Binder).
+
+reproduce_command: "python scorer.py candidates.jsonl submission.csv"
+# The single command that produces submission.csv from candidates.jsonl.
+# Should run end-to-end within 5 minutes on CPU with 16GB RAM and no network.
+# ============================================================================
+# Compute environment
+# ============================================================================
+compute:
+  platform: "Local Windows Laptop (AMD)" 
+  cpu_cores: 8                                  
+  ram_gb: 8                                    
+  python_version: "3.11"                      
+  os: "Windows 11"                              
+  uses_gpu_for_inference: false                 
+  has_network_during_ranking: false             
+  pre_computation_required: false               
+  pre_computation_time_minutes: 0               
+
+# ============================================================================
+# AI tools declaration
+# ============================================================================
+ai_tools_used:
+  - "Claude"        
+  - "Gemini"        
+
+ai_usage_summary: |
+  Used Claude for initial architectural drafting and baseline logic generation. 
+  Used Gemini for debugging execution environments, formatting outputs, and optimizing the deterministic scoring pipeline to ensure strict compliance with constraints. 
+  No candidate data was fed to any external LLMs.
+
+# ============================================================================
+# Approach summary (optional but recommended)
+# ============================================================================
+methodology_summary: |
+  A high-speed, deterministic expert system built in pure Python. It ranks candidates using a 0-1 normalized scoring algorithm across six weighted dimensions: technical skills (40%), experience trajectory (25%), profile fit (15%), behavioral engagement signals (12%), education (5%), and location (3%). It features a dynamic synonym-mapping engine for semantic proxying and heavily penalizes domain mismatches to filter keyword stuffers. Processes 100K records in seconds with zero external dependencies.
+
+# ============================================================================
+# Declarations
+# ============================================================================
+declarations:
+  read_submission_spec: true        
+  code_is_original_work: true       
+  no_collusion: true                
+  honeypot_check_done: true         
+  reproduction_tested: true

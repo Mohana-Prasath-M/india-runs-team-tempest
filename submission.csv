@@ -1,0 +1,101 @@
+candidate_id,rank,score,reasoning
+CAND_0039754,1,1.0,Senior Applied Scientist with 16.2 yrs; 11 AI core skills matched; response rate 0.81; last active 2026-05-14
+CAND_0046525,2,1.0,Senior Machine Learning Engineer with 6.1 yrs; 9 AI core skills matched; response rate 0.88; last active 2026-05-23
+CAND_0071974,3,1.0,Senior AI Engineer with 7.8 yrs; 12 AI core skills matched; response rate 0.76; last active 2026-04-16
+CAND_0079387,4,1.0,AI Engineer with 6.9 yrs; 9 AI core skills matched; response rate 0.81; last active 2026-04-25
+CAND_0095619,5,1.0,NLP Engineer with 15.6 yrs; 12 AI core skills matched; response rate 0.90; last active 2026-04-16
+CAND_0000031,6,0.9951,Recommendation Systems Engineer with 6.0 yrs; 11 AI core skills matched; response rate 0.91; last active 2026-05-24
+CAND_0084819,7,0.9875,Search Engineer with 4.5 yrs; 10 AI core skills matched; response rate 0.74; last active 2026-05-09
+CAND_0052328,8,0.9864,Recommendation Systems Engineer with 6.5 yrs; 9 AI core skills matched; response rate 0.79; last active 2026-03-31
+CAND_0036184,9,0.9859,Recommendation Systems Engineer with 6.0 yrs; 9 AI core skills matched; response rate 0.90; last active 2026-05-26
+CAND_0030031,10,0.9848,AI Engineer with 5.7 yrs; 10 AI core skills matched; response rate 0.94; last active 2026-05-22
+CAND_0045250,11,0.9833,Applied ML Engineer with 6.6 yrs; 12 AI core skills matched; response rate 0.74; last active 2026-04-29
+CAND_0029367,12,0.9806,Senior Data Scientist with 5.7 yrs; 9 AI core skills matched; response rate 0.77; last active 2026-05-20
+CAND_0088025,13,0.9801,Staff Machine Learning Engineer with 8.6 yrs; 11 AI core skills matched; response rate 0.83; last active 2026-05-14
+CAND_0064904,14,0.9779,AI Engineer with 4.9 yrs; 10 AI core skills matched; response rate 0.78; last active 2026-03-17
+CAND_0041669,15,0.976,Recommendation Systems Engineer with 8.0 yrs; 11 AI core skills matched; response rate 0.77; last active 2026-04-06
+CAND_0079284,16,0.9714,Machine Learning Engineer with 4.9 yrs; 10 AI core skills matched; response rate 0.79; last active 2026-04-11
+CAND_0055992,17,0.9666,AI Engineer with 16.9 yrs; 10 AI core skills matched; response rate 0.72; last active 2026-03-28
+CAND_0086022,18,0.9661,Senior Applied Scientist with 5.3 yrs; 13 AI core skills matched; response rate 0.55; last active 2026-04-15
+CAND_0049538,19,0.9644,Applied ML Engineer with 5.8 yrs; 11 AI core skills matched; response rate 0.72; last active 2026-05-27
+CAND_0081686,20,0.964,Search Engineer with 6.0 yrs; 11 AI core skills matched; response rate 0.91; last active 2026-04-25
+CAND_0002025,21,0.9639,Senior AI Engineer with 5.9 yrs; 14 AI core skills matched; response rate 0.80; last active 2026-05-26
+CAND_0096142,22,0.9614,Applied ML Engineer with 5.0 yrs; 8 AI core skills matched; response rate 0.84; last active 2026-05-21
+CAND_0020708,23,0.96,Search Engineer with 4.2 yrs; 10 AI core skills matched; response rate 0.84; last active 2026-03-25
+CAND_0081846,24,0.9575,Lead AI Engineer with 6.7 yrs; 11 AI core skills matched; response rate 0.73; last active 2026-05-03
+CAND_0027691,25,0.9573,NLP Engineer with 6.5 yrs; 9 AI core skills matched; response rate 0.68; last active 2026-03-31
+CAND_0055905,26,0.9534,Senior Machine Learning Engineer with 8.1 yrs; 10 AI core skills matched; response rate 0.87; last active 2026-05-17
+CAND_0010257,27,0.9533,Senior Data Scientist with 6.5 yrs; 8 AI core skills matched; response rate 0.72; last active 2026-05-13
+CAND_0039838,28,0.9525,Recommendation Systems Engineer with 4.9 yrs; 10 AI core skills matched; response rate 0.80; last active 2026-04-21
+CAND_0077337,29,0.952,Staff Machine Learning Engineer with 7.0 yrs; 11 AI core skills matched; response rate 0.95; last active 2026-05-26
+CAND_0037944,30,0.9515,Senior Data Scientist with 4.9 yrs; 12 AI core skills matched; response rate 0.42; last active 2026-03-22
+CAND_0054123,31,0.9502,Applied ML Engineer with 4.7 yrs; 9 AI core skills matched; response rate 0.87; last active 2026-05-08
+CAND_0050454,32,0.9481,AI Engineer with 6.8 yrs; 12 AI core skills matched; response rate 0.77; last active 2026-04-27
+CAND_0074225,33,0.9467,Machine Learning Engineer with 4.3 yrs; 10 AI core skills matched; response rate 0.91; last active 2026-05-20
+CAND_0018549,34,0.9457,Recommendation Systems Engineer with 6.8 yrs; 8 AI core skills matched; response rate 0.73; last active 2026-04-28
+CAND_0093547,35,0.9455,Senior Machine Learning Engineer with 2.9 yrs; 10 AI core skills matched; response rate 0.75; last active 2026-04-10
+CAND_0039383,36,0.9453,Applied ML Engineer with 7.1 yrs; 10 AI core skills matched; response rate 0.61; last active 2026-03-19
+CAND_0042506,37,0.9446,Search Engineer with 4.2 yrs; 9 AI core skills matched; response rate 0.48; last active 2026-05-22
+CAND_0076163,38,0.9428,NLP Engineer with 6.9 yrs; 8 AI core skills matched; response rate 0.84; last active 2026-05-10
+CAND_0013536,39,0.9423,Applied ML Engineer with 14.1 yrs; 11 AI core skills matched; response rate 0.87; last active 2026-04-28
+CAND_0061655,40,0.9402,Machine Learning Engineer with 4.6 yrs; 10 AI core skills matched; response rate 0.88; last active 2026-05-21
+CAND_0050876,41,0.9383,Applied ML Engineer with 6.0 yrs; 10 AI core skills matched; response rate 0.67; last active 2026-05-26
+CAND_0009024,42,0.9373,Search Engineer with 5.2 yrs; 9 AI core skills matched; response rate 0.46; last active 2026-04-09
+CAND_0018499,43,0.9373,Senior Machine Learning Engineer with 7.2 yrs; 12 AI core skills matched; response rate 0.61; last active 2026-05-13
+CAND_0068351,44,0.9363,Lead AI Engineer with 6.4 yrs; 11 AI core skills matched; response rate 0.86; last active 2026-04-11
+CAND_0011162,45,0.9327,Recommendation Systems Engineer with 5.8 yrs; 13 AI core skills matched; response rate 0.75; last active 2026-05-10
+CAND_0006567,46,0.9305,Senior AI Engineer with 7.9 yrs; 7 AI core skills matched; response rate 0.79; last active 2026-05-03
+CAND_0069905,47,0.93,Applied ML Engineer with 6.6 yrs; 8 AI core skills matched; response rate 0.78; last active 2026-04-21
+CAND_0075574,48,0.9296,Machine Learning Engineer with 5.7 yrs; 10 AI core skills matched; response rate 0.58; last active 2026-05-17
+CAND_0009691,49,0.9289,Applied ML Engineer with 6.2 yrs; 11 AI core skills matched; response rate 0.64; last active 2026-05-16
+CAND_0041568,50,0.9274,Search Engineer with 5.2 yrs; 10 AI core skills matched; response rate 0.52; last active 2026-04-06
+CAND_0037566,51,0.9265,Machine Learning Engineer with 6.9 yrs; 10 AI core skills matched; response rate 0.50; last active 2026-04-20
+CAND_0022812,52,0.9264,Applied ML Engineer with 4.5 yrs; 10 AI core skills matched; response rate 0.79; last active 2026-03-19
+CAND_0040887,53,0.9252,Machine Learning Engineer with 4.7 yrs; 9 AI core skills matched; response rate 0.84; last active 2026-05-24
+CAND_0020350,54,0.925,AI Engineer with 5.8 yrs; 10 AI core skills matched; response rate 0.58; last active 2026-04-04
+CAND_0046064,55,0.9245,Senior NLP Engineer with 8.9 yrs; 8 AI core skills matched; response rate 0.78; last active 2026-04-26
+CAND_0066999,56,0.9233,Recommendation Systems Engineer with 5.9 yrs; 8 AI core skills matched; response rate 0.63; last active 2026-04-05
+CAND_0081053,57,0.9222,NLP Engineer with 5.4 yrs; 7 AI core skills matched; response rate 0.83; last active 2026-03-31
+CAND_0094056,58,0.9193,NLP Engineer with 5.9 yrs; 11 AI core skills matched; response rate 0.82; last active 2026-04-16
+CAND_0064326,59,0.9189,Search Engineer with 7.6 yrs; 8 AI core skills matched; response rate 0.94; last active 2026-05-21
+CAND_0099806,60,0.9184,AI Engineer with 4.6 yrs; 8 AI core skills matched; response rate 0.76; last active 2026-05-05
+CAND_0075249,61,0.9178,Applied ML Engineer with 6.2 yrs; 7 AI core skills matched; response rate 0.82; last active 2026-04-09
+CAND_0032807,62,0.9177,Machine Learning Engineer with 4.2 yrs; 11 AI core skills matched; response rate 0.51; last active 2026-03-22
+CAND_0066376,63,0.9172,Applied ML Engineer with 5.7 yrs; 9 AI core skills matched; response rate 0.51; last active 2026-05-03
+CAND_0008239,64,0.9155,AI Engineer with 4.0 yrs; 12 AI core skills matched; response rate 0.73; last active 2026-03-15
+CAND_0044855,65,0.9152,Senior Data Scientist with 6.6 yrs; 10 AI core skills matched; response rate 0.57; last active 2026-04-24
+CAND_0020877,66,0.9147,Applied ML Engineer with 5.1 yrs; 10 AI core skills matched; response rate 0.66; last active 2026-04-03
+CAND_0008978,67,0.9142,Junior ML Engineer with 6.7 yrs; 11 AI core skills matched; response rate 0.29; last active 2026-04-13
+CAND_0024990,68,0.9135,Junior ML Engineer with 5.2 yrs; 9 AI core skills matched; response rate 0.83; last active 2026-05-23
+CAND_0012957,69,0.9106,Search Engineer with 4.9 yrs; 9 AI core skills matched; response rate 0.67; last active 2026-05-02
+CAND_0062247,70,0.9104,AI Engineer with 7.3 yrs; 8 AI core skills matched; response rate 0.78; last active 2026-04-23
+CAND_0005260,71,0.91,Senior NLP Engineer with 5.2 yrs; 9 AI core skills matched; response rate 0.86; last active 2026-05-10
+CAND_0016659,72,0.9099,ML Engineer with 4.4 yrs; 8 AI core skills matched; response rate 0.89; last active 2026-05-22
+CAND_0086151,73,0.9097,Recommendation Systems Engineer with 7.7 yrs; 11 AI core skills matched; response rate 0.52; last active 2026-03-23
+CAND_0061265,74,0.9094,Recommendation Systems Engineer with 6.6 yrs; 7 AI core skills matched; response rate 0.94; last active 2026-03-25
+CAND_0089552,75,0.9089,Machine Learning Engineer with 6.0 yrs; 10 AI core skills matched; response rate 0.49; last active 2026-04-27
+CAND_0011687,76,0.9086,Senior NLP Engineer with 7.8 yrs; 8 AI core skills matched; response rate 0.89; last active 2026-05-10
+CAND_0024466,77,0.9086,Search Engineer with 5.2 yrs; 11 AI core skills matched; response rate 0.47; last active 2026-05-22
+CAND_0036437,78,0.9071,Search Engineer with 4.8 yrs; 8 AI core skills matched; response rate 0.87; last active 2026-05-14
+CAND_0057701,79,0.9068,Recommendation Systems Engineer with 4.1 yrs; 9 AI core skills matched; response rate 0.56; last active 2026-05-10
+CAND_0052706,80,0.9064,AI Research Engineer with 5.1 yrs; 10 AI core skills matched; response rate 0.79; last active 2026-05-05
+CAND_0080766,81,0.906,Staff Machine Learning Engineer with 8.8 yrs; 10 AI core skills matched; response rate 0.66; last active 2026-04-09
+CAND_0032515,82,0.9048,Machine Learning Engineer with 5.1 yrs; 9 AI core skills matched; response rate 0.54; last active 2026-05-14
+CAND_0091909,83,0.9036,Machine Learning Engineer with 6.9 yrs; 10 AI core skills matched; response rate 0.65; last active 2026-03-18
+CAND_0078492,84,0.9035,Recommendation Systems Engineer with 5.1 yrs; 10 AI core skills matched; response rate 0.70; last active 2026-04-01
+CAND_0006557,85,0.903,NLP Engineer with 7.9 yrs; 11 AI core skills matched; response rate 0.63; last active 2026-04-10
+CAND_0037980,86,0.9029,Senior Applied Scientist with 9.0 yrs; 9 AI core skills matched; response rate 0.63; last active 2026-03-28
+CAND_0076904,87,0.9011,Senior Data Scientist with 4.2 yrs; 13 AI core skills matched; response rate 0.54; last active 2026-04-21
+CAND_0015578,88,0.8998,AI Engineer with 5.4 yrs; 10 AI core skills matched; response rate 0.65; last active 2026-04-01
+CAND_0015528,89,0.8997,Applied ML Engineer with 7.4 yrs; 9 AI core skills matched; response rate 0.53; last active 2026-04-16
+CAND_0007009,90,0.8994,Recommendation Systems Engineer with 7.9 yrs; 11 AI core skills matched; response rate 0.62; last active 2026-03-19
+CAND_0041610,91,0.8993,Recommendation Systems Engineer with 6.7 yrs; 9 AI core skills matched; response rate 0.52; last active 2026-05-14
+CAND_0033179,92,0.897,AI Research Engineer with 6.9 yrs; 8 AI core skills matched; response rate 0.84; last active 2026-05-22
+CAND_0060072,93,0.8939,Staff Machine Learning Engineer with 5.7 yrs; 11 AI core skills matched; response rate 0.10; last active 2026-01-24
+CAND_0034164,94,0.8938,Data Scientist with 3.6 yrs; 9 AI core skills matched; response rate 0.84; last active 2026-05-23
+CAND_0095528,95,0.8937,Senior Data Scientist with 5.3 yrs; 9 AI core skills matched; response rate 0.55; last active 2026-05-03
+CAND_0077956,96,0.8925,Computer Vision Engineer with 6.4 yrs; 8 AI core skills matched; response rate 0.88; last active 2026-05-22
+CAND_0094759,97,0.8925,Lead AI Engineer with 8.6 yrs; 10 AI core skills matched; response rate 0.11; last active 2026-01-08
+CAND_0015582,98,0.8911,ML Engineer with 4.4 yrs; 9 AI core skills matched; response rate 0.82; last active 2026-05-24
+CAND_0073314,99,0.8904,Senior Software Engineer (ML) with 5.2 yrs; 8 AI core skills matched; response rate 0.84; last active 2026-05-25
+CAND_0080534,100,0.8896,ML Engineer with 3.8 yrs; 8 AI core skills matched; response rate 0.91; last active 2026-05-26
